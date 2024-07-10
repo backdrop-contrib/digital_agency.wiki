@@ -4,7 +4,7 @@ Most Backdrop CMS recipes simple configure your site and/or add content. They do
 
 We recommend backing up your site before installation, because there is no way to automatically undo the changes that this recipe will make to your site. 
 
-If you wish to manually revert some or all functionality (or simply better understand it), here is a list of what this recipes has done to your site:
+If you wish to manually revert some or all functionality (or simply better understand it), here is a list of what this recipes has done (or will do) to your site:
 
 1. Required you to download, install, and enable the following modules.
 * Mini Layouts (creates regions in footer)
