@@ -34,6 +34,11 @@ If you wish to manually revert some or all functionality (or simply better under
 * Checks for default "Your first post" node and unpublishes it.
 * Creates default content for 4 posts for news feed. 
 * Removes breadcrumbs
+* Creates a custom layout for Services content/nodes.
+* Creates a custom layout for Portfolio Projects content/nodes.
+* Changes text and image in the front page hero block.
+* Changes Home page layout to use a modified version of Sutro Layout
+* Changes Default layout to use a modified version of Boxton Layout
 
 * Removes the following blocks from the front page:
   * Promoted Cards Block
@@ -52,5 +57,6 @@ If you wish to manually revert some or all functionality (or simply better under
 
 * Repositions the following blocks on the front page:
   * Powered By Block
+
 
 
