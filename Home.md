@@ -19,3 +19,10 @@ If you wish to manually revert some or all functionality (or simply better under
 * FAQ Recipe & FAQ Sample Content
 * Portfolio Projects Recipe & Portfolio Projects Sample Content
 * Testimonial Recipe & Testimonial Sample Content
+
+3. Theme / CSS Alterations
+* Makes included views grids responsive. 
+* Improves the appearance of Mini Layout in footer, including small tweaks to menu.
+* Improves the default appearance of content in Portfolio Projects Recipe.
+* Improves the default appearance of tags. 
+* Improves the default appearance of the FAQ block on front page.
